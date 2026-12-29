@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0a3d4f,100:00d4ff&height=220&section=header&text=Amar788kar&fontSize=64&fontColor=e6faff&stroke=00d4ff&strokeWidth=1&animation=twinkling&desc=DevOps%20%C2%B7%20Backend%20%C2%B7%20Game%20Dev&descSize=18&descAlignY=72&fontAlignY=42" width="100%" alt="header" />
 
 <a href="https://github.com/Amar788kar">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=620&lines=%24+whoami;Pipelines+CI%2FCD+avec+Jenkins+%2B+Docker;APIs+Python+%2F+Flask+et+Node.js;Jeux+3D+sous+Unity+en+C%23;git+push+--and-ship-it" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=620&lines=%24+whoami;SaaS+multi-tenant+en+Go+%2B+Angular;Pipelines+CI%2FCD+avec+Jenkins+%2B+Docker;APIs+Python+%2F+Flask+et+Node.js;Jeux+3D+sous+Unity+en+C%23;git+push+--and-ship-it" alt="Typing SVG" />
 </a>
 
 <p>
@@ -20,9 +20,11 @@
 
 ```ts
 const amar = {
-  focus:     ["CI/CD", "Conteneurs", "Backend", "Game dev"],
-  devops:    ["Jenkins", "Docker", "GitHub Actions", "Linux"],
-  backend:   ["Python", "Flask", "Node.js", "Express"],
+  focus:     ["SaaS", "CI/CD", "Conteneurs", "Backend", "Game dev"],
+  devops:    ["Docker", "Traefik", "Jenkins", "GitHub Actions", "Linux"],
+  backend:   ["Go", "Gin", "Python", "Flask", "Node.js", "Express"],
+  frontend:  ["Angular", "TypeScript"],
+  data:      ["PostgreSQL", "Redis"],
   gamedev:   ["Unity 2022 LTS", "C#"],
   learning:  "Automatiser tout ce qui se repete",
   motto:     "Build -> Test -> Deploy -> Verify",
@@ -33,15 +35,27 @@ const amar = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,js,nodejs,express,cs,unity&theme=dark" alt="langages" />
+<img src="https://skillicons.dev/icons?i=go,python,flask,nodejs,express,ts,angular,cs,unity&theme=dark" alt="langages" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,linux,bash,git,github,vscode&theme=dark" alt="outils" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,docker,jenkins,githubactions,linux,bash,git,github&theme=dark" alt="outils" />
 
 </div>
 
 ## `> ls ./projets`
 
 <table>
+  <tr>
+    <td colspan="3" valign="top">
+      <h3><a href="https://github.com/Amar788kar/saas">CRM BTP</a> <sub>projet principal</sub></h3>
+      <p>CRM SaaS multi-tenant pour les entreprises du BTP. API REST en Go (Gin) avec JWT, Argon2, RBAC et rate limiting. Frontend Angular 18 : prospects, clients, visites, devis, projets, paiements. Stack complete sous Docker Compose derriere Traefik.</p>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white" alt="Traefik" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+  </tr>
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Amar788kar/neon-runner">Neon Runner</a></h3>
