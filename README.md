@@ -28,18 +28,6 @@
 
 ### Projets
 
-<p align="center">
-  <a href="https://github.com/Amar788kar/neon-runner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amar788kar&repo=neon-runner&theme=tokyonight&hide_border=true" alt="neon-runner" />
-  </a>
-  <a href="https://github.com/Amar788kar/jenkins-flask-lab">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amar788kar&repo=jenkins-flask-lab&theme=tokyonight&hide_border=true" alt="jenkins-flask-lab" />
-  </a>
-  <a href="https://github.com/Amar788kar/node-render-demo-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amar788kar&repo=node-render-demo-&theme=tokyonight&hide_border=true" alt="node-render-demo" />
-  </a>
-</p>
-
 | Projet | Description |
 | --- | --- |
 | [neon-runner](https://github.com/Amar788kar/neon-runner) | Endless runner 3D (Unity 2022 LTS, C#), sans assets externes |
@@ -49,8 +37,8 @@
 ### Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Amar788kar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amar788kar&layout=compact&theme=tokyonight&hide_border=true" alt="langages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Amar788kar&theme=tokyonight" alt="stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Amar788kar&theme=tokyonight" alt="langages" />
 </p>
 
 <p align="center">
